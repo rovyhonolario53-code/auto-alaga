@@ -7,6 +7,7 @@ A static website (HTML, CSS and a little JavaScript). No build step and no datab
 - `services.html` Services, time and price for each service, price table by vehicle size, basic maintenance
 - `about.html` Story, mission, vision, who we serve, logo
 - `contact.html` Booking form, Messenger, hours, area, map placeholder, FAQ
+- `privacy.html` Privacy policy for booking details and third-party embeds
 
 ## Fill in the real details (one file)
 Open `js/config.js`. Replace everything in [BRACKETS]: phone, email, hours, service area, Messenger link, social links, prices, times, reviews and payment methods. The pages update automatically.
@@ -30,6 +31,7 @@ The Messenger buttons stay greyed out until you paste a real link in `messenger`
 4. After a minute your site is live at `https://YOUR-USERNAME.github.io/REPOSITORY-NAME/`.
 
 ## Notes
+- The header's Dark mode toggle saves your choice in this browser.
 - The booking form does not send anything by itself (a static site has no server). It checks the details, then lets the customer copy them and message you on Messenger.
 - Fonts (Oswald and Roboto) load from Google Fonts, so the site needs an internet connection to look right.
 - Keep a log of the AI prompts used and what your group changed, for your documentation.

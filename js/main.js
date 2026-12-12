@@ -32,6 +32,17 @@
     t.setAttribute('aria-expanded', String(!open)); n.classList.toggle('is-open', !open);
   });
 
+  var theme = document.documentElement.dataset.theme === 'dark' ? 'dark' : 'light';
+  document.querySelectorAll('[data-theme-toggle]').forEach(function (button) {
+    button.setAttribute('aria-pressed', String(theme === 'dark'));
+    button.addEventListener('click', function () {
+      theme = theme === 'dark' ? 'light' : 'dark';
+      document.documentElement.dataset.theme = theme;
+      localStorage.setItem('auto-alaga-theme', theme);
+      button.setAttribute('aria-pressed', String(theme === 'dark'));
+    });
+  });
+
   document.querySelectorAll('[data-ba]').forEach(function (b) {
     var r = b.querySelector('input'), set = function () { b.style.setProperty('--pos', r.value + '%'); };
     r.addEventListener('input', set); set();

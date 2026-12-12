@@ -7,6 +7,7 @@
 <meta name="description" content="Book a detailing slot with Auto Alaga, or reach us by Messenger, phone or email.">
 <meta name="theme-color" content="#252729">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<script>document.documentElement.dataset.theme = localStorage.getItem('auto-alaga-theme') === 'dark' ? 'dark' : 'light';</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
@@ -18,9 +19,9 @@
 <header class="site-header"><div class="wrap bar">
 <a class="brand" href="index.html"><img src="assets/logo.png" alt="" width="62" height="44"><span><b>Auto Alaga</b><small>Auto care and service</small></span></a>
 <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
-<nav id="nav" class="nav" aria-label="Main"><a href="index.html">Home</a><a href="services.html">Services</a><a href="about.html">About Us</a><a href="contact.html#faq">FAQ</a><a href="contact.html" aria-current="page">Contact</a><a class="btn btn--red" href="contact.html#booking">Book now</a></nav>
+<nav id="nav" class="nav" aria-label="Main"><a href="index.html">Home</a><a href="services.html">Services</a><a href="about.html">About Us</a><a href="contact.html#faq">FAQ</a><a href="contact.html" aria-current="page">Contact</a><a class="btn btn--red" href="contact.html#booking">Book now</a><button class="theme-toggle" type="button" data-theme-toggle aria-label="Toggle dark mode" aria-pressed="false"><span class="theme-toggle__track" aria-hidden="true"><svg class="theme-toggle__icon theme-toggle__sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.5"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg><svg class="theme-toggle__icon theme-toggle__moon" viewBox="0 0 24 24"><path d="M20.5 14.8A8.5 8.5 0 0 1 9.2 3.5 8.5 8.5 0 1 0 20.5 14.8Z"/></svg><span class="theme-toggle__thumb"></span></span></button></nav>
 </div></header>
-<main id="main">
+<main id="main" tabindex="-1">
 
 <section class="pagehead"><div class="wrap"><span class="bar-red"></span><h1>Contact and booking</h1><p>Choose a service and a date. We will confirm your slot on Messenger or by phone.</p></div></section>
 
@@ -29,13 +30,14 @@
 <h2 style="font-size:clamp(30px,4vw,42px);margin-bottom:24px">Book a detailing slot</h2>
 <form id="booking-form" novalidate>
 <div class="fieldgrid">
-<div class="field"><label for="f-name">Full name</label><input id="f-name" name="name" type="text" autocomplete="name" required><div class="err" data-err="name"></div></div>
-<div class="field"><label for="f-phone">Phone number</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" required><div class="err" data-err="phone"></div></div>
-<div class="field"><label for="f-car">Car type</label><select id="f-car" name="car" required><option value="">Choose one</option><option>Sedan</option><option>SUV</option><option>Van</option><option>Motorcycle or tricycle</option><option>Other</option></select><div class="err" data-err="car"></div></div>
-<div class="field"><label for="f-service">Service</label><select id="f-service" name="service" required><option value="">Choose one</option><option>Full detail package</option><option>Basic wash</option><option>Interior deep clean</option><option>Exterior detail</option><option>Engine bay cleaning</option><option>Headlight restoration</option><option>Ceramic or wax coating</option><option>Odor and sanitizing treatment</option><option>Mobile service</option><option>Basic maintenance</option></select><div class="err" data-err="service"></div></div>
+<div class="field"><label for="f-name">Full name</label><input id="f-name" name="name" type="text" autocomplete="name" aria-describedby="err-name" required><div class="err" id="err-name" data-err="name"></div></div>
+<div class="field"><label for="f-phone">Phone number</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" aria-describedby="err-phone" required><div class="err" id="err-phone" data-err="phone"></div></div>
+<div class="field"><label for="f-car">Car type</label><select id="f-car" name="car" aria-describedby="err-car" required><option value="">Choose one</option><option>Sedan</option><option>SUV</option><option>Van</option><option>Motorcycle or tricycle</option><option>Other</option></select><div class="err" id="err-car" data-err="car"></div></div>
+<div class="field"><label for="f-service">Service</label><select id="f-service" name="service" aria-describedby="err-service" required><option value="">Choose one</option><option>Full detail package</option><option>Basic wash</option><option>Interior deep clean</option><option>Exterior detail</option><option>Engine bay cleaning</option><option>Headlight restoration</option><option>Ceramic or wax coating</option><option>Odor and sanitizing treatment</option><option>Mobile service</option><option>Basic maintenance</option></select><div class="err" id="err-service" data-err="service"></div></div>
 </div>
-<div class="field"><label for="f-date">Preferred date</label><input id="f-date" name="date" type="date" required><div class="err" data-err="date"></div></div>
+<div class="field"><label for="f-date">Preferred date</label><input id="f-date" name="date" type="date" aria-describedby="err-date" required><div class="err" id="err-date" data-err="date"></div></div>
 <div class="field"><label for="f-msg">Message (optional)</label><textarea id="f-msg" name="message"></textarea></div>
+<p class="note">The form does not send or save your details. <a class="link" href="privacy.html">Read our privacy policy</a>.</p>
 <button class="btn btn--red" type="submit">Review booking details</button>
 </form>
 <div class="result" id="booking-result" tabindex="-1" hidden>
@@ -72,7 +74,7 @@
 <div><img src="assets/logo-light.png" alt="Auto Alaga" width="84" height="60"><p>Malinis sa loob, kintab sa labas.</p></div>
 <div><h2>Call or message</h2><ul><li><a data-href="tel:phone" href="#"><span data-cfg="phone">[PHONE]</span></a></li><li><a data-href="mail:email" href="#"><span data-cfg="email">[EMAIL]</span></a></li></ul></div>
 <div><h2>Hours and area</h2><p data-cfg="hours">[DAYS AND HOURS]</p><p data-cfg="area">[SERVICE AREA]</p></div>
-<div><h2>Follow us</h2><ul><li><a data-href="url:facebook" href="#">Facebook</a></li><li><a data-href="url:instagram" href="#">Instagram</a></li></ul></div>
+<div><h2>Follow us</h2><ul><li><a data-href="url:facebook" href="#">Facebook</a></li><li><a data-href="url:instagram" href="#">Instagram</a></li><li><a href="privacy.html">Privacy policy</a></li></ul></div>
 </div>
 <p class="legal">&copy; <span data-year>2026</span> Auto Alaga. All rights reserved.</p>
 </div></footer>

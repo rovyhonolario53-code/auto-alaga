@@ -7,6 +7,7 @@
 <meta name="description" content="Interior and exterior detailing, coatings and basic maintenance with prices by vehicle size.">
 <meta name="theme-color" content="#252729">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<script>document.documentElement.dataset.theme = localStorage.getItem('auto-alaga-theme') === 'dark' ? 'dark' : 'light';</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
@@ -18,9 +19,9 @@
 <header class="site-header"><div class="wrap bar">
 <a class="brand" href="index.html"><img src="assets/logo.png" alt="" width="62" height="44"><span><b>Auto Alaga</b><small>Auto care and service</small></span></a>
 <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
-<nav id="nav" class="nav" aria-label="Main"><a href="index.html">Home</a><a href="services.html" aria-current="page">Services</a><a href="about.html">About Us</a><a href="contact.html#faq">FAQ</a><a href="contact.html">Contact</a><a class="btn btn--red" href="contact.html#booking">Book now</a></nav>
+<nav id="nav" class="nav" aria-label="Main"><a href="index.html">Home</a><a href="services.html" aria-current="page">Services</a><a href="about.html">About Us</a><a href="contact.html#faq">FAQ</a><a href="contact.html">Contact</a><a class="btn btn--red" href="contact.html#booking">Book now</a><button class="theme-toggle" type="button" data-theme-toggle aria-label="Toggle dark mode" aria-pressed="false"><span class="theme-toggle__track" aria-hidden="true"><svg class="theme-toggle__icon theme-toggle__sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.5"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg><svg class="theme-toggle__icon theme-toggle__moon" viewBox="0 0 24 24"><path d="M20.5 14.8A8.5 8.5 0 0 1 9.2 3.5 8.5 8.5 0 1 0 20.5 14.8Z"/></svg><span class="theme-toggle__thumb"></span></span></button></nav>
 </div></header>
-<main id="main">
+<main id="main" tabindex="-1">
 
 <section class="pagehead"><div class="wrap"><span class="bar-red"></span><h1>Services</h1><p>Detailing first. Every price and time is shown upfront, by vehicle size.</p></div></section>
 
@@ -74,7 +75,7 @@
 <div><img src="assets/logo-light.png" alt="Auto Alaga" width="84" height="60"><p>Malinis sa loob, kintab sa labas.</p></div>
 <div><h2>Call or message</h2><ul><li><a data-href="tel:phone" href="#"><span data-cfg="phone">[PHONE]</span></a></li><li><a data-href="mail:email" href="#"><span data-cfg="email">[EMAIL]</span></a></li></ul></div>
 <div><h2>Hours and area</h2><p data-cfg="hours">[DAYS AND HOURS]</p><p data-cfg="area">[SERVICE AREA]</p></div>
-<div><h2>Follow us</h2><ul><li><a data-href="url:facebook" href="#">Facebook</a></li><li><a data-href="url:instagram" href="#">Instagram</a></li></ul></div>
+<div><h2>Follow us</h2><ul><li><a data-href="url:facebook" href="#">Facebook</a></li><li><a data-href="url:instagram" href="#">Instagram</a></li><li><a href="privacy.html">Privacy policy</a></li></ul></div>
 </div>
 <p class="legal">&copy; <span data-year>2026</span> Auto Alaga. All rights reserved.</p>
 </div></footer>
