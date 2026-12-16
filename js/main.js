@@ -8,6 +8,15 @@
     if (v != null) el.textContent = v;
     if (isPh(el.textContent)) { el.classList.add('ph'); el.title = 'Placeholder: edit js/config.js'; }
   });
+  document.querySelectorAll('[data-rating]').forEach(function (el) {
+    var value = get(S, el.dataset.rating), rating = Number(value), hasRating = Number.isInteger(rating) && rating >= 1 && rating <= 5;
+    var stars = '';
+    for (var i = 1; i <= 5; i++) stars += hasRating && i <= rating ? '★' : '☆';
+    el.textContent = stars;
+    el.setAttribute('role', 'img');
+    el.setAttribute('aria-label', hasRating ? rating + ' out of 5 stars' : 'Rating placeholder');
+    if (!hasRating) el.classList.add('quote-card__stars--placeholder');
+  });
   document.querySelectorAll('[data-href]').forEach(function (el) {
     var p = el.dataset.href.split(':'), v = get(S, p[1]) || '';
     if (!v || isPh(v)) { el.setAttribute('href', '#'); el.setAttribute('aria-disabled', 'true'); el.addEventListener('click', function (e) { e.preventDefault(); }); return; }
@@ -47,6 +56,26 @@
     var r = b.querySelector('input'), set = function () { b.style.setProperty('--pos', r.value + '%'); };
     r.addEventListener('input', set); set();
   });
+
+  var quoteTrack = document.querySelector('[data-quote-track]');
+  var quotePrev = document.querySelector('[data-quote-prev]');
+  var quoteNext = document.querySelector('[data-quote-next]');
+  if (quoteTrack && quotePrev && quoteNext) {
+    var updateQuoteControls = function () {
+      quotePrev.disabled = quoteTrack.scrollLeft <= 3;
+      quoteNext.disabled = quoteTrack.scrollLeft + quoteTrack.clientWidth >= quoteTrack.scrollWidth - 3;
+    };
+    var scrollQuotes = function (direction) {
+      var card = quoteTrack.querySelector('.quote-card');
+      var gap = parseFloat(getComputedStyle(quoteTrack).columnGap) || 0;
+      quoteTrack.scrollBy({ left: direction * (card.getBoundingClientRect().width + gap), behavior: 'smooth' });
+    };
+    quotePrev.addEventListener('click', function () { scrollQuotes(-1); });
+    quoteNext.addEventListener('click', function () { scrollQuotes(1); });
+    quoteTrack.addEventListener('scroll', updateQuoteControls);
+    window.addEventListener('resize', updateQuoteControls);
+    updateQuoteControls();
+  }
 
   var f = document.getElementById('booking-form');
   if (f) {

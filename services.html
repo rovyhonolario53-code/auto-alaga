@@ -25,25 +25,61 @@
 
 <section class="pagehead"><div class="wrap"><span class="bar-red"></span><h1>Services</h1><p>Detailing first. Every price and time is shown upfront, by vehicle size.</p></div></section>
 
-<section class="section" id="detailing" style="padding-top:24px"><div class="wrap">
-<article class="feature" id="full">
-<div class="feature__img"><img data-img="paint" alt="Mirror-gloss paint after polishing" width="900" height="700"></div>
-<div class="feature__body"><span class="badge">Best value</span><h2 style="font-size:clamp(32px,4vw,46px);margin-bottom:12px">Full detail package</h2><p>Interior and exterior together, so the whole car gets the same attention.</p>
-<ul><li>Interior deep clean: vacuum, seat and carpet shampoo, dashboard and panel cleaning</li><li>Exterior detail: wash, clay bar, polish and wax</li></ul>
-<dl class="meta"><div><dt>Time needed</dt><dd data-cfg="times.full">[TIME]</dd></div><div><dt>From</dt><dd data-cfg="prices.full.sedan">[PRICE]</dd></div></dl>
-<a class="btn btn--red" href="contact.html#booking">Book the full package</a></div>
+<section class="section section--paper section--services" id="detailing"><div class="wrap">
+<div class="head service-head"><div><span class="bar-red"></span><h2>Detailing services</h2><p>Choose a service. Prices shown are starting prices for sedans.</p></div></div>
+<div class="service-grid">
+<article class="service-card" id="basic">
+<div class="service-card__heading"><h3>Basic wash</h3><p class="service-card__price">From <strong data-cfg="prices.basic.sedan">[PRICE]</strong></p></div>
+<p>Exterior wash, tire shine and a quick dry to keep everyday dust and road grime at bay.</p>
+<p class="service-card__includes"><strong>Includes:</strong> Exterior wash, tire shine and quick drying.</p>
+<div class="service-card__footer"><span>Duration: <span data-cfg="times.basic">[TIME]</span></span><a href="contact.html#booking">Book service</a></div>
 </article>
-<div style="margin-top:64px"><div class="head" style="margin-bottom:16px"><div><span class="bar-red"></span><h2>Detailing services</h2></div></div>
-<article class="svc" id="basic"><div class="svc__ic"><svg class="ic" aria-hidden="true"><use href="#i-drop"/></svg></div><div><h3>Basic wash</h3><p>Exterior wash, tire shine and a quick dry.</p></div><div class="svc__side"><p style="margin:0">Time: <span data-cfg="times.basic">[TIME]</span></p><p style="margin:0 0 8px"><strong>From <span data-cfg="prices.basic.sedan">[PRICE]</span></strong></p><a class="link" href="contact.html#booking">Book this</a></div></article>
-<article class="svc" id="interior"><div class="svc__ic"><svg class="ic" aria-hidden="true"><use href="#i-sparkle"/></svg></div><div><h3>Interior deep clean</h3><p>Vacuum, seat and carpet shampoo, dashboard and panel cleaning.</p></div><div class="svc__side"><p style="margin:0">Time: <span data-cfg="times.interior">[TIME]</span></p><p style="margin:0 0 8px"><strong>From <span data-cfg="prices.interior.sedan">[PRICE]</span></strong></p><a class="link" href="contact.html#booking">Book this</a></div></article>
-<article class="svc" id="exterior"><div class="svc__ic"><svg class="ic" aria-hidden="true"><use href="#i-sparkle"/></svg></div><div><h3>Exterior detail</h3><p>Wash, clay bar, polish and wax for shine.</p></div><div class="svc__side"><p style="margin:0">Time: <span data-cfg="times.exterior">[TIME]</span></p><p style="margin:0 0 8px"><strong>From <span data-cfg="prices.exterior.sedan">[PRICE]</span></strong></p><a class="link" href="contact.html#booking">Book this</a></div></article>
-<article class="svc" id="engine"><div class="svc__ic"><svg class="ic" aria-hidden="true"><use href="#i-wrench"/></svg></div><div><h3>Engine bay cleaning</h3><p>Safe degreasing and dressing.</p></div><div class="svc__side"><p style="margin:0">Time: <span data-cfg="times.engine">[TIME]</span></p><p style="margin:0 0 8px"><strong>From <span data-cfg="prices.engine.sedan">[PRICE]</span></strong></p><a class="link" href="contact.html#booking">Book this</a></div></article>
-<article class="svc" id="headlight"><div class="svc__ic"><svg class="ic" aria-hidden="true"><use href="#i-star"/></svg></div><div><h3>Headlight restoration</h3><p>Removes yellowing and fog for clearer lights.</p></div><div class="svc__side"><p style="margin:0">Time: <span data-cfg="times.headlight">[TIME]</span></p><p style="margin:0 0 8px"><strong>From <span data-cfg="prices.headlight.sedan">[PRICE]</span></strong></p><a class="link" href="contact.html#booking">Book this</a></div></article>
-<article class="svc" id="coating"><div class="svc__ic"><svg class="ic" aria-hidden="true"><use href="#i-shield"/></svg></div><div><h3>Ceramic or wax coating</h3><p>Long-lasting paint protection.</p></div><div class="svc__side"><p style="margin:0">Time: <span data-cfg="times.coating">[TIME]</span></p><p style="margin:0 0 8px"><strong>From <span data-cfg="prices.coating.sedan">[PRICE]</span></strong></p><a class="link" href="contact.html#booking">Book this</a></div></article>
-<article class="svc" id="odor"><div class="svc__ic"><svg class="ic" aria-hidden="true"><use href="#i-drop"/></svg></div><div><h3>Odor and sanitizing treatment</h3><p>Removes smells and kills germs.</p></div><div class="svc__side"><p style="margin:0">Time: <span data-cfg="times.odor">[TIME]</span></p><p style="margin:0 0 8px"><strong>From <span data-cfg="prices.odor.sedan">[PRICE]</span></strong></p><a class="link" href="contact.html#booking">Book this</a></div></article>
+<article class="service-card" id="interior">
+<div class="service-card__heading"><h3>Interior deep cleaning</h3><p class="service-card__price">From <strong data-cfg="prices.interior.sedan">[PRICE]</strong></p></div>
+<p>A thorough cabin clean to lift embedded dirt and freshen the inside.</p>
+<p class="service-card__includes"><strong>Includes:</strong> Vacuuming, seat and carpet shampoo, dashboard and panel cleaning.</p>
+<div class="service-card__footer"><span>Duration: <span data-cfg="times.interior">[TIME]</span></span><a href="contact.html#booking">Book service</a></div>
+</article>
+<article class="service-card" id="exterior">
+<div class="service-card__heading"><h3>Exterior detailing</h3><p class="service-card__price">From <strong data-cfg="prices.exterior.sedan">[PRICE]</strong></p></div>
+<p>Restore the shine and help protect paint from daily road grime.</p>
+<p class="service-card__includes"><strong>Includes:</strong> Wash, clay bar, polish and wax.</p>
+<div class="service-card__footer"><span>Duration: <span data-cfg="times.exterior">[TIME]</span></span><a href="contact.html#booking">Book service</a></div>
+</article>
+<article class="service-card service-card--featured" id="full">
+<span class="service-card__badge">Best value</span>
+<div class="service-card__heading"><h3>Full detailing package</h3><p class="service-card__price">From <strong data-cfg="prices.full.sedan">[PRICE]</strong></p></div>
+<p>Interior and exterior care together, for a complete refresh.</p>
+<p class="service-card__includes"><strong>Includes:</strong> Interior deep clean plus exterior wash, clay bar, polish and wax.</p>
+<div class="service-card__footer"><span>Duration: <span data-cfg="times.full">[TIME]</span></span><a href="contact.html#booking">Book package</a></div>
+</article>
+<article class="service-card" id="engine">
+<div class="service-card__heading"><h3>Engine bay cleaning</h3><p class="service-card__price">From <strong data-cfg="prices.engine.sedan">[PRICE]</strong></p></div>
+<p>Careful cleaning and dressing to refresh the engine bay.</p>
+<p class="service-card__includes"><strong>Includes:</strong> Engine bay cleaning and dressing.</p>
+<div class="service-card__footer"><span>Duration: <span data-cfg="times.engine">[TIME]</span></span><a href="contact.html#booking">Book service</a></div>
+</article>
+<article class="service-card" id="headlight">
+<div class="service-card__heading"><h3>Headlight restoration</h3><p class="service-card__price">From <strong data-cfg="prices.headlight.sedan">[PRICE]</strong></p></div>
+<p>Improve clarity by removing surface yellowing and haze.</p>
+<p class="service-card__includes"><strong>Includes:</strong> Headlight restoration and polishing.</p>
+<div class="service-card__footer"><span>Duration: <span data-cfg="times.headlight">[TIME]</span></span><a href="contact.html#booking">Book service</a></div>
+</article>
+<article class="service-card" id="coating">
+<div class="service-card__heading"><h3>Ceramic or wax coating</h3><p class="service-card__price">From <strong data-cfg="prices.coating.sedan">[PRICE]</strong></p></div>
+<p>Add a protective finish and a lasting shine to your paintwork.</p>
+<p class="service-card__includes"><strong>Includes:</strong> Surface preparation and selected wax or ceramic coating.</p>
+<div class="service-card__footer"><span>Duration: <span data-cfg="times.coating">[TIME]</span></span><a href="contact.html#booking">Book service</a></div>
+</article>
+<article class="service-card" id="odor">
+<div class="service-card__heading"><h3>Odor removal and sanitizing</h3><p class="service-card__price">From <strong data-cfg="prices.odor.sedan">[PRICE]</strong></p></div>
+<p>Freshen the cabin and treat unwanted interior odors.</p>
+<p class="service-card__includes"><strong>Includes:</strong> Odor treatment and sanitizing.</p>
+<div class="service-card__footer"><span>Duration: <span data-cfg="times.odor">[TIME]</span></span><a href="contact.html#booking">Book service</a></div>
+</article>
 </div></div></section>
 
-<section class="section section--paper" id="prices"><div class="wrap">
+<section class="section" id="prices"><div class="wrap">
 <div class="head"><div><span class="bar-red"></span><h2>Prices by vehicle size</h2></div></div>
 <div class="tablewrap"><table class="pricetable">
 <thead><tr><th scope="col">Service</th><th scope="col">Sedan</th><th scope="col">SUV</th><th scope="col">Van</th></tr></thead>
