@@ -1,37 +1,39 @@
-# Auto Alaga website
+# Auto Alaga — Business Overview
 
-A static website (HTML, CSS and a little JavaScript). No build step and no database, so it works on GitHub Pages.
+> **Fictional concept:** Auto Alaga is a made-up business created for a final project. Its services, pricing, contact details, and customer reviews are illustrative examples, not real business information.
 
-## Pages
-- `index.html` Home (hero, services overview, why Auto Alaga, before and after, testimonials, booking call to action)
-- `services.html` Services, time and price for each service, price table by vehicle size, basic maintenance
-- `about.html` Story, mission, vision, who we serve, logo
-- `contact.html` Booking form, Messenger, hours, area, map placeholder, FAQ
-- `privacy.html` Privacy policy for booking details and third-party embeds
+## Overview
 
-## Fill in the real details (one file)
-Open `js/config.js`. Replace everything in [BRACKETS]: phone, email, hours, service area, Messenger link, social links, prices, times, reviews and payment methods. The pages update automatically.
+Auto Alaga is imagined as a friendly, affordable vehicle-care service focused on cleaning, restoring, and protecting cars inside and out. Its name combines “Auto” (car) with “Alaga,” a Filipino word meaning care.
 
-The Messenger buttons stay greyed out until you paste a real link in `messenger`.
+**Tagline:** “Malinis sa loob, kintab sa labas.”  
+*Clean inside, shine outside.*
 
-## Photos
-- The service and before-and-after photos come from your Stitch draft and load from the links in `js/config.js` (`images`). If one stops loading, the site shows a labeled gray placeholder. Download the photo from Stitch, save it in `assets/images`, and paste the new path in `config.js`.
-- The hero car and the logo are the ones from your Stitch draft (`assets/images/hero-car.png`, `assets/logo.png`). The car shows a real car brand's design, so consider replacing it with your own photo.
+## What it offers
 
-## Replace the photos
-- Hero car: replace `assets/images/hero-car.png` with your own car photo as a transparent PNG. Keep the image wide, with the car cut out.
-- Before and after: use the same angle for both photos, then update `seatBefore`, `seatAfter`, `hoodBefore`, `hoodAfter` in `config.js`.
-- Logo: replace `assets/logo.png` (light backgrounds) and `assets/logo-light.png` (dark footer) with your final logo files.
-- Map: paste your Google Maps embed code in `contact.html` where the map placeholder is.
+The concept focuses on detailing services, with basic maintenance as an additional offering:
 
-## Put it online with GitHub Pages
-1. Create a new repository on GitHub and upload all files in this folder (keep the folder structure).
-2. Go to Settings, then Pages.
-3. Under "Build and deployment", choose "Deploy from a branch", pick `main` and `/ (root)`, then Save.
-4. After a minute your site is live at `https://YOUR-USERNAME.github.io/REPOSITORY-NAME/`.
+- **Interior detailing:** Vacuuming, seat and carpet shampooing, and cleaning interior panels.
+- **Exterior detailing:** Washing, clay-bar treatment, polishing, and waxing.
+- **Full detailing package:** Interior and exterior care together.
+- **Additional detailing:** Engine-bay cleaning, headlight restoration, wax or ceramic coating, and odor treatment.
+- **Basic maintenance:** Simple upkeep such as oil changes, fluid top-ups, and basic checks.
 
-## Notes
-- The header's Dark mode toggle saves your choice in this browser.
-- The booking form does not send anything by itself (a static site has no server). It checks the details, then lets the customer copy them and message you on Messenger.
-- Fonts (Oswald and Roboto) load from Google Fonts, so the site needs an internet connection to look right.
-- Keep a log of the AI prompts used and what your group changed, for your documentation.
+Prices and estimated service times are presented by vehicle size to make the options easier to compare.
+
+## Intended customers
+
+Auto Alaga is designed for people who want a clean, well-kept vehicle but may not have the time or equipment to detail it themselves. The imagined customer groups include busy car owners, families, ride-hailing and delivery drivers, small businesses with vehicles, and car enthusiasts.
+
+## Mission and vision
+
+- **Mission:** Provide accessible, reliable vehicle detailing with care and attention to each vehicle.
+- **Vision:** Become a trusted local vehicle-care concept known for quality service and customer satisfaction.
+
+## Brand and customer experience
+
+The brand aims to feel approachable, honest, and careful. Its visual identity uses a charcoal and red palette, bold headings, car-care imagery, and clear service information. Visitors can explore services, compare prices, view example before-and-after images, and prepare a sample booking request.
+
+## Website notes
+
+The website is a static demonstration. Its booking form validates information in the browser and creates a summary, but does not send or save a booking. The testimonials and business details are also sample content and should not be represented as real.
